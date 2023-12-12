@@ -1,40 +1,39 @@
 # Docs
-### Installation
-To use this code, make sure you have the following dependencies installed:
 
-Python 3.8 or newer: [www.python.org](https://www.python.org/) <br>
-Colorama: ``pip install colorama`` <br><br>
-To install Architech, run the following command in your terminal:
-``pip install architech``
+## Dependencies
+To use Architech, make sure you have the following dependencies installed:
+- Python 3.8 or newer
+- Colorama - `pip install colorama`
 
-To import it to your Python script, simply add the following code:
-```py
-import architech
-```
+## Functions
+`name(model_name)`: <br>
+Sets the model's name and returns a loading message.
 
-### Getting Started
-Multiple sections are included in the Architech package.
-If you are new to Architech, this part of the documentation is meant for you.
+`hello(model_name, choice)`: <br>
+Greets the user based on a predefined choice.
 
-```py
-from architech import start
-```
+`hello_output(user_name, sentence)`: <br>
+Enter a reply from the user.
 
-### Functions
-- ``name(user_name)``:<br>
-Sets the model's name and returns a loading message.<br>
-**Example Usage: ``print(start.name('Bob'))``**
-
-- ``hello(user_name, choice)``:<br>
-Greets the user based on a predefined choice.<br>
-**Example Usage: ``print(start.hello('Bob', 'a1'))``**
-
-### Parameters
-- ``user_name`` (str):<br>
+## Parameters
+`model_name` (str): <br>
 The name to set for the model.
 
-- ``choice`` (str):<br>
-The greeting choice (a1, a2, or a3).<br>
-``a1``: "Hello! How may I help you?"<br>
-``a2``: "Hello. How may I assist you today?"<br>
-``a3``: "yo. what's up."<br>
+`choice` (str): <br>
+The greeting choice (a1, a2, a3, a4, a5, a6, a7, a8, a9, or a10).
+- a1: "Hello! How may I help you?"
+- a2: "Hello. How may I assist you today?"
+- a3: "yo. what's up."
+- a4: "Greetings! How can I be of service?"
+- a5: "Hi! What brings you here?"
+- a6: "Salutations! Ready for a chat?"
+- a7: "Ahoy there! What brings you here?"
+- a8: "Hello! Anything exciting happening?"
+- a9: "Hey! What's the plan for today?"
+- a10: "Yo! What's the latest news?"
+
+`user_name` (str): <br>
+The display name of the user.
+
+`sentence` (str): <br>
+A response to the model greeting.
